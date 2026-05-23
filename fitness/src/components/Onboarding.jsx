@@ -12,7 +12,7 @@ export default function Onboarding() {
     age: 40,
     heightFt: 5,
     heightIn: 9,
-    weight: 190,
+    weight: 210,
     bodyFat: 25,
     targetBodyFat: 16,
     sex: 'male',
